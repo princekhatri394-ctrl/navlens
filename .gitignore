@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/*.csv
+data/*.txt
+frontend/node_modules/
+frontend/dist/
+frontend/.env
